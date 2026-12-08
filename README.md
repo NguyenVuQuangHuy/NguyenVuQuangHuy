@@ -2,24 +2,28 @@
   <img src="./assets/header-banner.svg" alt="Huy Nguyen — Obsidian Crimson Banner" width="100%" />
 </div>
 
-<a href="https://github.com/NguyenVuQuangHuy">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=3000&pause=1000&color=DC2626&vCenter=true&width=520&height=36&lines=Hello%2C+I'm+Nguyen+Vu+Quang+Huy!;Building+Web+Apps+%26+Business+Systems;Obsidian+%E2%80%A2+Stark+White+%E2%80%A2+Crimson" alt="Typing SVG" />
-</a>
+<div align="center">
+  <a href="https://github.com/NguyenVuQuangHuy">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=3000&pause=1000&color=DC2626&center=true&vCenter=true&width=640&height=42&lines=Hello%2C+I'm+Nguyen+Vu+Quang+Huy!;Building+Web+Apps+%26+Business+Systems;Obsidian+%E2%80%A2+Stark+White+%E2%80%A2+Crimson" alt="Typing SVG" />
+  </a>
+</div>
 
-<br clear="right" />
+<!-- ==================== 3D CHIBI SPOTLIGHT ==================== -->
+<div align="center">
+  <img src="./assets/chibi-crimson.png" width="200" alt="Huy Nguyen 3D Crimson Cape Chibi" />
+</div>
 
 <div align="center">
   <img src="./assets/divider.svg" alt="Divider" width="100%" />
 </div>
 
-<!-- ==================== HERO SPLIT: ABOUT ME + 3D CHIBI ==================== -->
-<img align="right" src="./assets/chibi-crimson.png" width="215" alt="Huy Nguyen 3D Crimson Cape Chibi" />
+<br />
+
 <!-- ==================== GITHUB TELEMETRY (OBSIDIAN x CRIMSON) ==================== -->
 <h3 align="center">▸ GITHUB TELEMETRY</h3>
 
 <div align="center">
-  <img height="165em" src="https://github-stats-extended.vercel.app/api?username=NguyenVuQuangHuy&show_icons=true&include_all_commits=true&count_private=true&bg_color=0E0E11&title_color=DC2626&icon_color=DC2626&text_color=F3F0F4&border_color=303033&border_radius=8" alt="Huy's GitHub Stats" />
-  <img height="165em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=NguyenVuQuangHuy&layout=compact&bg_color=0E0E11&title_color=DC2626&text_color=F3F0F4&border_color=303033&border_radius=8" alt="Huy's Top Languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=NguyenVuQuangHuy&show_icons=true&include_all_commits=true&count_private=true&bg_color=0E0E11&title_color=DC2626&icon_color=DC2626&text_color=F3F0F4&border_color=303033&border_radius=8" alt="Huy's GitHub Stats" />&nbsp;&nbsp;<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=NguyenVuQuangHuy&layout=compact&bg_color=0E0E11&title_color=DC2626&text_color=F3F0F4&border_color=303033&border_radius=8" alt="Huy's Top Languages" />
 </div>
 
 <br />
@@ -33,6 +37,8 @@
     <img src="https://skillicons.dev/icons?i=php,laravel,js,html,css,mysql,git,github,vscode&theme=dark" alt="Tech Stack" />
   </a>
 </p>
+
+<br />
 
 <div align="center">
   <img src="./assets/footer-banner.svg" alt="Footer" width="100%" />
