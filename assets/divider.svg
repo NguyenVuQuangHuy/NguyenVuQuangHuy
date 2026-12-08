@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="22" viewBox="0 0 900 22" role="img" aria-label="Crimson Slash Divider">
+  <defs>
+    <linearGradient id="lineLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#303033" stop-opacity="0"/>
+      <stop offset="85%" stop-color="#303033" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#DC2626" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="lineRight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#DC2626" stop-opacity="1"/>
+      <stop offset="15%" stop-color="#303033" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#303033" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="10.25" width="402" height="1.5" fill="url(#lineLeft)"/>
+  <polygon points="424,18 432,4 438,4 430,18" fill="#DC2626"/>
+  <rect x="444" y="6" width="10" height="10" transform="rotate(45 449 11)" fill="#1B1B1E" stroke="#DC2626" stroke-width="1.8"/>
+  <polygon points="462,18 470,4 476,4 468,18" fill="#DC2626"/>
+  <rect x="488" y="10.25" width="402" height="1.5" fill="url(#lineRight)"/>
+</svg>
