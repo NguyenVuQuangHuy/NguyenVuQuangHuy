@@ -8,10 +8,6 @@
   </a>
 </div>
 
-<div align="center">
-  <img src="./assets/divider.svg" alt="Divider" width="100%" />
-</div>
-
 <!-- ==================== GITHUB TELEMETRY + 3D CHIBI ==================== -->
 <h3 align="center">▸ GITHUB TELEMETRY</h3>
 
