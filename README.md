@@ -42,9 +42,6 @@
     <img src="https://skillicons.dev/icons?i=php,laravel,js,html,css,mysql,git,github,vscode&theme=dark" alt="Tech Stack" />
   </a>
 </p>
-
-<br />
-
 <div align="center">
   <img src="./assets/footer-banner.svg" alt="Footer" width="100%" />
 </div>
