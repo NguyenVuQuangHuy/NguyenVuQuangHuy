@@ -35,9 +35,5 @@
 </p>
 
 <div align="center">
-  <img src="./assets/divider.svg" alt="Divider" width="100%" />
-</div>
-
-<div align="center">
   <img src="./assets/footer-banner.svg" alt="Footer" width="100%" />
 </div>
