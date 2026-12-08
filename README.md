@@ -7,7 +7,9 @@
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=3000&pause=1000&color=DC2626&center=true&vCenter=true&width=640&height=42&lines=Hello%2C+I'm+Nguyen+Vu+Quang+Huy!;Building+Web+Apps+%26+Business+Systems;Obsidian+%E2%80%A2+Stark+White+%E2%80%A2+Crimson" alt="Typing SVG" />
   </a>
 </div>
-
+<div align="center">
+  <img src="./assets/divider.svg" alt="Divider" width="100%" />
+</div>
 <!-- ==================== GITHUB TELEMETRY + 3D CHIBI ==================== -->
 <h3 align="center">▸ GITHUB TELEMETRY</h3>
 
