@@ -2,11 +2,6 @@
   <img src="./assets/header-banner.svg" alt="Huy Nguyen — Obsidian Crimson Banner" width="100%" />
 </div>
 
-<br />
-
-<!-- ==================== HERO SPLIT: ABOUT ME + 3D CHIBI ==================== -->
-<img align="right" src="./assets/chibi-crimson.png" width="215" alt="Huy Nguyen 3D Crimson Cape Chibi" />
-
 <a href="https://github.com/NguyenVuQuangHuy">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=3000&pause=1000&color=DC2626&vCenter=true&width=520&height=36&lines=Hello%2C+I'm+Nguyen+Vu+Quang+Huy!;Building+Web+Apps+%26+Business+Systems;Obsidian+%E2%80%A2+Stark+White+%E2%80%A2+Crimson" alt="Typing SVG" />
 </a>
@@ -17,6 +12,8 @@
   <img src="./assets/divider.svg" alt="Divider" width="100%" />
 </div>
 
+<!-- ==================== HERO SPLIT: ABOUT ME + 3D CHIBI ==================== -->
+<img align="right" src="./assets/chibi-crimson.png" width="215" alt="Huy Nguyen 3D Crimson Cape Chibi" />
 <!-- ==================== GITHUB TELEMETRY (OBSIDIAN x CRIMSON) ==================== -->
 <h3 align="center">▸ GITHUB TELEMETRY</h3>
 
