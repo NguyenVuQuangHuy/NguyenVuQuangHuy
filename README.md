@@ -68,9 +68,6 @@ const huyNguyen = {
   <a href="https://www.facebook.com/huy.nguyen.216034/">
     <img src="https://img.shields.io/badge/Facebook-Huy_Nguyen-0E0E11?style=for-the-badge&logo=facebook&logoColor=white&labelColor=DC2626" alt="Facebook" />
   </a>
-  <a href="https://github.com/NguyenVuQuangHuy">
-    <img src="https://img.shields.io/badge/GitHub-NguyenVuQuangHuy-0E0E11?style=for-the-badge&logo=github&logoColor=white&labelColor=1B1B1E" alt="GitHub" />
-  </a>
   <!-- Thay email thật của bạn vào 2 chỗ bên dưới -->
   <a href="mailto:huylqd30@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact_Me-0E0E11?style=for-the-badge&logo=gmail&logoColor=white&labelColor=DC2626" alt="Email" />
