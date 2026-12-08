@@ -11,19 +11,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=3000&pause=1000&color=DC2626&vCenter=true&width=520&height=36&lines=Hello%2C+I'm+Nguyen+Vu+Quang+Huy!;Building+Web+Apps+%26+Business+Systems;Obsidian+%E2%80%A2+Stark+White+%E2%80%A2+Crimson" alt="Typing SVG" />
 </a>
 
-Mình là **Huy Nguyễn** — sinh viên CNTT đam mê xây dựng các hệ thống web thực tế, tối ưu quy trình nghiệp vụ và tạo ra trải nghiệm giao diện có cá tính riêng.
-
-```ts
-const huyNguyen = {
-    alias: "HuyNguyen",
-    role: "IT Student & Full-Stack Builder",
-    focus: ["Web Applications", "CRM & Business Systems", "Clean UI"],
-    currentlyBuilding: "cellphones-crm & web backends",
-    palette: ["Obsidian #0E0E11", "Crimson #DC2626", "Stark White #F3F0F4"],
-    openTo: "Collaboration & Interesting Projects",
-};
-```
-
 <br clear="right" />
 
 <div align="center">
