@@ -22,7 +22,7 @@
         <img width="530" src="https://github-stats-extended.vercel.app/api/top-langs/?username=NguyenVuQuangHuy&layout=compact&card_width=530&bg_color=0E0E11&title_color=DC2626&text_color=F3F0F4&border_color=303033&border_radius=8" alt="Huy's Top Languages" />
       </td>
       <td align="center" valign="middle">
-        <img src="./assets/chibi-crimson.png" width="260" alt="Huy Nguyen 3D Crimson Cape Chibi" />
+        <img src="./assets/chibi-animated.svg" width="260" alt="Huy Nguyen 3D Crimson Cape Chibi" />
       </td>
     </tr>
   </table>
