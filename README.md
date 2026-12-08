@@ -40,11 +40,6 @@ const huyNguyen = {
 
 <br />
 
-<div align="center">
-  <img width="490" src="https://streak-stats.demolab.com?user=NguyenVuQuangHuy&background=0E0E11&border=303033&border_radius=8&ring=DC2626&fire=DC2626&currStreakLabel=DC2626&sideLabels=F3F0F4&currStreakNum=F3F0F4&sideNums=F3F0F4&dates=ADAAAE" alt="GitHub Streak" />
-</div>
-<br />
-
 <!-- ==================== TECH STACK ==================== -->
 <h3 align="center">▸ TECH ARSENAL</h3>
 
@@ -58,23 +53,6 @@ const huyNguyen = {
 <div align="center">
   <img src="./assets/divider.svg" alt="Divider" width="100%" />
 </div>
-
-<br />
-
-<!-- ==================== CONNECT ==================== -->
-<h3 align="center">▸ CONNECT</h3>
-
-<p align="center">
-  <a href="https://www.facebook.com/huy.nguyen.216034/">
-    <img src="https://img.shields.io/badge/Facebook-Huy_Nguyen-0E0E11?style=for-the-badge&logo=facebook&logoColor=white&labelColor=DC2626" alt="Facebook" />
-  </a>
-  <!-- Thay email thật của bạn vào 2 chỗ bên dưới -->
-  <a href="mailto:huylqd30@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-0E0E11?style=for-the-badge&logo=gmail&logoColor=white&labelColor=DC2626" alt="Email" />
-  </a>
-</p>
-
-<br />
 
 <div align="center">
   <img src="./assets/footer-banner.svg" alt="Footer" width="100%" />
