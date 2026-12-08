@@ -17,12 +17,12 @@
   <table>
     <tr>
       <td align="center" valign="middle">
-        <img width="440" src="https://github-stats-extended.vercel.app/api?username=NguyenVuQuangHuy&show_icons=true&include_all_commits=true&count_private=true&card_width=440&bg_color=0E0E11&title_color=DC2626&icon_color=DC2626&text_color=F3F0F4&border_color=303033&border_radius=8" alt="Huy's GitHub Stats" />
+        <img width="530" src="https://github-stats-extended.vercel.app/api?username=NguyenVuQuangHuy&show_icons=true&include_all_commits=true&count_private=true&card_width=530&bg_color=0E0E11&title_color=DC2626&icon_color=DC2626&text_color=F3F0F4&border_color=303033&border_radius=8" alt="Huy's GitHub Stats" />
         <br />
-        <img width="440" src="https://github-stats-extended.vercel.app/api/top-langs/?username=NguyenVuQuangHuy&layout=compact&card_width=440&bg_color=0E0E11&title_color=DC2626&text_color=F3F0F4&border_color=303033&border_radius=8" alt="Huy's Top Languages" />
+        <img width="530" src="https://github-stats-extended.vercel.app/api/top-langs/?username=NguyenVuQuangHuy&layout=compact&card_width=530&bg_color=0E0E11&title_color=DC2626&text_color=F3F0F4&border_color=303033&border_radius=8" alt="Huy's Top Languages" />
       </td>
       <td align="center" valign="middle">
-        <img src="./assets/chibi-crimson.png" width="230" alt="Huy Nguyen 3D Crimson Cape Chibi" />
+        <img src="./assets/chibi-crimson.png" width="260" alt="Huy Nguyen 3D Crimson Cape Chibi" />
       </td>
     </tr>
   </table>
